@@ -1,0 +1,180 @@
+{
+  "models": {},
+  "paired_bootstrap": {
+    "ResNet-18 minus YOLOv8n-cls (Brier)": {
+      "diff_mean": -0.0029671418329128207,
+      "ci_low": -0.0038326233989183028,
+      "ci_high": -0.0021371319364860094
+    },
+    "ResNet-18 minus EfficientNet-B0 (Brier)": {
+      "diff_mean": -0.00027885442434897977,
+      "ci_low": -0.001255867810670698,
+      "ci_high": 0.0005950703635480932
+    },
+    "ResNet-18 minus MobileNetV3-Large (Brier)": {
+      "diff_mean": -0.005719466529439333,
+      "ci_low": -0.006756249166456419,
+      "ci_high": -0.004702045529021192
+    }
+  },
+  "completeness_tc": {
+    "YOLOv8n-cls": {
+      "25": {
+        "T_global": 1.115,
+        "T_c": 3.759,
+        "ece_global": 0.49,
+        "ece_tc": 0.4943,
+        "fbr_global": 0.0,
+        "fbr_tc": 0.0
+      },
+      "50": {
+        "T_global": 1.115,
+        "T_c": 2.078,
+        "ece_global": 0.4172,
+        "ece_tc": 0.4463,
+        "fbr_global": 0.0,
+        "fbr_tc": 0.0
+      },
+      "75": {
+        "T_global": 1.115,
+        "T_c": 1.4,
+        "ece_global": 0.2267,
+        "ece_tc": 0.2476,
+        "fbr_global": 0.0,
+        "fbr_tc": 0.0
+      },
+      "100": {
+        "T_global": 1.115,
+        "T_c": 1.095,
+        "ece_global": 0.0991,
+        "ece_tc": 0.0979,
+        "fbr_global": 0.0,
+        "fbr_tc": 0.0
+      }
+    },
+    "ResNet-18": {
+      "25": {
+        "T_global": 1.215,
+        "T_c": 3.565,
+        "ece_global": 0.4911,
+        "ece_tc": 0.4942,
+        "fbr_global": 0.0,
+        "fbr_tc": 0.0
+      },
+      "50": {
+        "T_global": 1.215,
+        "T_c": 2.153,
+        "ece_global": 0.4149,
+        "ece_tc": 0.4443,
+        "fbr_global": 0.0,
+        "fbr_tc": 0.0
+      },
+      "75": {
+        "T_global": 1.215,
+        "T_c": 1.502,
+        "ece_global": 0.228,
+        "ece_tc": 0.2471,
+        "fbr_global": 0.0,
+        "fbr_tc": 0.0
+      },
+      "100": {
+        "T_global": 1.215,
+        "T_c": 1.187,
+        "ece_global": 0.0919,
+        "ece_tc": 0.0903,
+        "fbr_global": 0.0,
+        "fbr_tc": 0.0
+      }
+    }
+  },
+  "distortions": {
+    "YOLOv8n-cls": {
+      "Clean": {
+        "acc_pct": 84.93,
+        "mean_target_conf_pct": 78.36
+      },
+      "H-Flip": {
+        "acc_pct": 84.97,
+        "mean_target_conf_pct": 78.38
+      },
+      "Jitter (\u00b112\u00b0)": {
+        "acc_pct": 84.88,
+        "mean_target_conf_pct": 78.25
+      },
+      "Upside Down (180\u00b0)": {
+        "acc_pct": 34.22,
+        "mean_target_conf_pct": 30.0
+      },
+      "Ghost Ink (50% Drop)": {
+        "acc_pct": 1.91,
+        "mean_target_conf_pct": 1.97
+      }
+    },
+    "MobileNetV3-Large": {
+      "Clean": {
+        "acc_pct": 83.79,
+        "mean_target_conf_pct": 77.24
+      },
+      "H-Flip": {
+        "acc_pct": 84.06,
+        "mean_target_conf_pct": 77.4
+      },
+      "Jitter (\u00b112\u00b0)": {
+        "acc_pct": 84.18,
+        "mean_target_conf_pct": 76.92
+      },
+      "Upside Down (180\u00b0)": {
+        "acc_pct": 33.56,
+        "mean_target_conf_pct": 29.46
+      },
+      "Ghost Ink (50% Drop)": {
+        "acc_pct": 2.78,
+        "mean_target_conf_pct": 2.7
+      }
+    },
+    "EfficientNet-B0": {
+      "Clean": {
+        "acc_pct": 84.92,
+        "mean_target_conf_pct": 78.73
+      },
+      "H-Flip": {
+        "acc_pct": 84.98,
+        "mean_target_conf_pct": 78.69
+      },
+      "Jitter (\u00b112\u00b0)": {
+        "acc_pct": 85.1,
+        "mean_target_conf_pct": 78.61
+      },
+      "Upside Down (180\u00b0)": {
+        "acc_pct": 34.66,
+        "mean_target_conf_pct": 30.78
+      },
+      "Ghost Ink (50% Drop)": {
+        "acc_pct": 3.64,
+        "mean_target_conf_pct": 3.37
+      }
+    },
+    "ResNet-18": {
+      "Clean": {
+        "acc_pct": 85.38,
+        "mean_target_conf_pct": 79.22
+      },
+      "H-Flip": {
+        "acc_pct": 85.33,
+        "mean_target_conf_pct": 79.25
+      },
+      "Jitter (\u00b112\u00b0)": {
+        "acc_pct": 85.38,
+        "mean_target_conf_pct": 79.29
+      },
+      "Upside Down (180\u00b0)": {
+        "acc_pct": 34.26,
+        "mean_target_conf_pct": 30.35
+      },
+      "Ghost Ink (50% Drop)": {
+        "acc_pct": 2.35,
+        "mean_target_conf_pct": 2.28
+      }
+    }
+  }
+}

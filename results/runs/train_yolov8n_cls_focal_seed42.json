@@ -1,0 +1,100 @@
+{
+  "run_id": "yolov8n_cls_focal_seed42",
+  "model_name": "yolov8n_cls",
+  "loss_name": "focal",
+  "seed": 42,
+  "epochs": 12,
+  "hparams": {
+    "lr": 0.0007060886961125453,
+    "weight_decay": 0.0019947354703074493,
+    "batch_size": 256
+  },
+  "best_val_hpo_nll": 0.5334506575927734,
+  "total_sec": 2018.6,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.0413,
+      "val_hpo_nll": 0.9153,
+      "val_hpo_acc": 0.7353,
+      "epoch_sec": 161.3
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5594,
+      "val_hpo_nll": 0.7812,
+      "val_hpo_acc": 0.7737,
+      "epoch_sec": 166.8
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4727,
+      "val_hpo_nll": 0.7136,
+      "val_hpo_acc": 0.7899,
+      "epoch_sec": 165.8
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4199,
+      "val_hpo_nll": 0.6607,
+      "val_hpo_acc": 0.8042,
+      "epoch_sec": 173.5
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.3813,
+      "val_hpo_nll": 0.6315,
+      "val_hpo_acc": 0.8151,
+      "epoch_sec": 171.6
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.3497,
+      "val_hpo_nll": 0.6248,
+      "val_hpo_acc": 0.8138,
+      "epoch_sec": 169.4
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.3222,
+      "val_hpo_nll": 0.5823,
+      "val_hpo_acc": 0.8279,
+      "epoch_sec": 167.7
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.2976,
+      "val_hpo_nll": 0.5681,
+      "val_hpo_acc": 0.8323,
+      "epoch_sec": 166.8
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.2766,
+      "val_hpo_nll": 0.5597,
+      "val_hpo_acc": 0.8356,
+      "epoch_sec": 172.4
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.2587,
+      "val_hpo_nll": 0.5481,
+      "val_hpo_acc": 0.8396,
+      "epoch_sec": 167.2
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.2458,
+      "val_hpo_nll": 0.5367,
+      "val_hpo_acc": 0.8424,
+      "epoch_sec": 169.2
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.2381,
+      "val_hpo_nll": 0.5335,
+      "val_hpo_acc": 0.8435,
+      "epoch_sec": 166.6
+    }
+  ]
+}

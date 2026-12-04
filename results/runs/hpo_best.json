@@ -1,0 +1,46 @@
+{
+  "yolov8n_cls": {
+    "best_params": {
+      "lr": 0.0007060886961125453,
+      "weight_decay": 0.0019947354703074493,
+      "batch_size": 256
+    },
+    "best_val_nll": 0.2608763140869141,
+    "best_val_acc": 0.92072,
+    "elapsed_sec": 308.3,
+    "n_trials": 8
+  },
+  "mobilenetv3_large": {
+    "best_params": {
+      "lr": 0.0015884086920668209,
+      "weight_decay": 0.0001303356747514745,
+      "batch_size": 256
+    },
+    "best_val_nll": 0.3338919763183594,
+    "best_val_acc": 0.9076,
+    "elapsed_sec": 1176.9,
+    "n_trials": 8
+  },
+  "efficientnet_b0": {
+    "best_params": {
+      "lr": 0.0016776947638602333,
+      "weight_decay": 0.00022158645374549912,
+      "batch_size": 256
+    },
+    "best_val_nll": 0.3230138208007812,
+    "best_val_acc": 0.90792,
+    "elapsed_sec": 1527.4,
+    "n_trials": 6
+  },
+  "resnet18": {
+    "best_params": {
+      "lr": 0.0008605034792033113,
+      "weight_decay": 0.022648248189516842,
+      "batch_size": 128
+    },
+    "best_val_nll": 0.21691887786865235,
+    "best_val_acc": 0.93544,
+    "elapsed_sec": 748.7,
+    "n_trials": 6
+  }
+}

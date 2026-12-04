@@ -1,0 +1,72 @@
+{
+  "model": "prod_best_quickdraw_yolo_100",
+  "size_mb": 3.07,
+  "top1_game100": 0.6621,
+  "temperature_T": 1.0,
+  "tau_msp_tpr95": 0.1942,
+  "game_metrics_raw": {
+    "target_ece": 0.21593190465070308,
+    "target_ece_pts": 215.93190465070307,
+    "target_ece_pos_only": 0.4570326915764808,
+    "target_ece_neg_only": 0.025168891706466676,
+    "brier_target": 0.1765853627821662,
+    "tbr": 0.3292,
+    "fbr_id_neg": 0.0014,
+    "fbr_id_hard_neg": 0.0024
+  },
+  "game_metrics_ts": {
+    "target_ece": 0.21593205252163114,
+    "target_ece_pts": 215.93205252163114,
+    "target_ece_pos_only": 0.4570329911684989,
+    "target_ece_neg_only": 0.025168889214731753,
+    "brier_target": 0.17658536804616598,
+    "tbr": 0.3292,
+    "fbr_id_neg": 0.0014,
+    "fbr_id_hard_neg": 0.0024
+  },
+  "near_ood_hard": {
+    "sep_msp": {
+      "auroc": 0.7363716093333332,
+      "aupr": 0.900153050594261,
+      "fpr95": 0.8326666666666667
+    },
+    "fbr_raw": {
+      "fbr_avg": 0.0008286666666666667,
+      "fbr_worst": 0.08286666666666667
+    },
+    "fbr_ts": {
+      "fbr_avg": 0.0008286666666666667,
+      "fbr_worst": 0.08286666666666667
+    }
+  },
+  "near_ood_easy": {
+    "sep_msp": {
+      "auroc": 0.7185503255384615,
+      "aupr": 0.8026144957068011,
+      "fpr95": 0.8544923076923077
+    },
+    "fbr_raw": {
+      "fbr_avg": 0.0009344615384615384,
+      "fbr_worst": 0.09344615384615385
+    },
+    "fbr_ts": {
+      "fbr_avg": 0.0009344615384615384,
+      "fbr_worst": 0.09344615384615385
+    }
+  },
+  "scribbles_disjoint": {
+    "sep_msp": {
+      "auroc": 0.8067336479999999,
+      "aupr": 0.9547618870838973,
+      "fpr95": 0.7104
+    },
+    "fbr_raw": {
+      "fbr_avg": 0.000107,
+      "fbr_worst": 0.0107
+    },
+    "fbr_ts": {
+      "fbr_avg": 0.000107,
+      "fbr_worst": 0.0107
+    }
+  }
+}

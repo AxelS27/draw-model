@@ -1,0 +1,59 @@
+project:
+  name: draw-model
+  seed_list: [42, 123, 2026]
+  device: cuda
+
+data:
+  image_size: 64
+  channels: 1
+  pad_px: 10
+  ink_threshold: 32
+  num_id_classes: 250
+  num_ood_classes: 95
+  samples_per_id_class: 5000
+  splits:
+    train: 4000
+    val_hpo: 250
+    val_calib: 250
+    test: 500
+  samples_per_ood_class: 500
+  recognized_only_train_val: true
+  pairing:
+    pos_ratio: 0.50
+    rand_neg_ratio: 0.25
+    hard_neg_ratio: 0.25
+    bonus_threshold: 0.85
+
+models:
+  - yolov8n_cls
+  - mobilenetv3_large
+  - efficientnet_b0
+  - resnet18
+
+training:
+  epochs: 20
+  batch_size: 256
+  num_workers: 4
+  amp: true
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.01
+  losses:
+    - ce
+    - label_smoothing
+    - focal
+  label_smoothing_eps: 0.1
+  focal_gamma: 2.0
+
+hpo:
+  n_trials: 15
+  subset_classes: 50
+  subset_train_per_class: 1000
+  epochs_per_trial: 8
+
+ood:
+  tpr_target: 0.95
+  methods:
+    - msp
+    - max_logit
+    - energy
